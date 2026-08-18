@@ -17,6 +17,10 @@ namespace WebAppGit18.Controllers
         {
             return View();
         }
+        public IActionResult Profile()
+        {
+            return View();
+        }
 
         public IActionResult Privacy()
         {
