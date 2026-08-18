@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37502.11 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebAppGit18", "WebAppGit18\WebAppGit18.csproj", "{080EADD9-5BF2-4875-84EC-4FD0214D9DA1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{080EADD9-5BF2-4875-84EC-4FD0214D9DA1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{080EADD9-5BF2-4875-84EC-4FD0214D9DA1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{080EADD9-5BF2-4875-84EC-4FD0214D9DA1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{080EADD9-5BF2-4875-84EC-4FD0214D9DA1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {279DF78B-03D0-43B2-9E7A-760B18798725}
+	EndGlobalSection
+EndGlobal
